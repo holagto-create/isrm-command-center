@@ -29,7 +29,7 @@ const T = {
 // ============================================================================
 const AY = "2025-2026";
 const SEM = "Second Semester";
-const PLACEHOLDER_URL = 'https://script.google.com/macros/s/AKfycbx8CiU_mcRmZYSJeuSvFNhAC_lK27W2_3bVTflplvn6s7a1jxPzmQIiABNX50CQGo7R2w/exec';
+const PLACEHOLDER_URL = '';
 
 // ============================================================================
 // HELPERS
