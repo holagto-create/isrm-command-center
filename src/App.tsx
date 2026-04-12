@@ -28,8 +28,8 @@ const T = {
 // CONSTANTS
 // ============================================================================
 const AY = "2025-2026";
-const SEM = "First Semester";
-const PLACEHOLDER_URL = 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE';
+const SEM = "Second Semester";
+const PLACEHOLDER_URL = 'https://script.google.com/macros/s/AKfycbx8CiU_mcRmZYSJeuSvFNhAC_lK27W2_3bVTflplvn6s7a1jxPzmQIiABNX50CQGo7R2w/exec';
 
 // ============================================================================
 // HELPERS
