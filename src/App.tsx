@@ -6,7 +6,7 @@ import type { Client, URS, FinancialSummary, DashboardData, ApiResponse } from '
 // ============================================================================
 // Google Apps Script Web App URL
 // Format: https://script.google.com/macros/s/<ID>/exec
-const API_URL = 'https://script.google.com/macros/s/AKfycbzEc6lRDxogwQqDi9Wop4thoRabXTD4qsRfLpfrKNY_ps4qpAj_vREidCz8YGSyu8-1Yw/exec?action=getDashboardData';
+const API_URL = 'https://script.google.com/macros/s/AKfycbx8CiU_mcRmZYSJeuSvFNhAC_lK27W2_3bVTflplvn6s7a1jxPzmQIiABNX50CQGo7R2w/exec';
 
 // ============================================================================
 // THEME TOKENS
